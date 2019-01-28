@@ -38,7 +38,9 @@ Null values will be left out of the response.
 
 
 ## Address Search
-Search for addresses using wildcard matching for each of the address components. The address query will be parsed and a wildcard attached to each part.  Subunits are not returned.  For details about a subunit, use the Address Info query.
+Search for addresses using wildcard matching for each of the address components. The address query will be parsed and a wildcard attached to each part.
+
+Subunits are not returned.  For details about a subunit, use the Address Info query.
 
 ### HTTP request
 ```
@@ -105,7 +107,7 @@ Returns an array of [Address](https://github.com/City-of-Bloomington/master_addr
 ```
 
 ## Address Info
-Return detailed information about a single address.  This includes [Location](https://github.com/City-of-Bloomington/master_address/blob/master/src/Domain/Locations/Entities/Location.php), Subunit, and Purpose entities.
+Return detailed information about a single address.  This includes [Location](https://github.com/City-of-Bloomington/master_address/blob/master/src/Domain/Locations/Entities/Location.php), [Subunit](https://github.com/City-of-Bloomington/master_address/blob/master/src/Domain/Subunits/Entities/Subunit.php), and Purpose entities.
 
 ### HTTP request
 ```
